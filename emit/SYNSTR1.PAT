@@ -1,0 +1,1 @@
+../src/patch/SYNSTR1.PAT
